@@ -51,7 +51,7 @@ jobs:
       - name: Install Cosign
         uses: step-security/cosign-installer@v4
         with:
-          cosign-release: 'v3.0.6'
+          cosign-release: 'v3.1.5'
       - name: Check install!
         run: cosign version
 ```
@@ -170,3 +170,9 @@ The following optional inputs:
 | `cosign-release` | `cosign` version to use instead of the default. |
 | `install-dir` | directory to place the `cosign` binary into instead of the default (`$HOME/.cosign`). |
 | `use-sudo` | set to `true` if `install-dir` location requires sudo privs. Defaults to false. |
+| `curl-retries` | number of times to retry each download on transient network failures (e.g. GitHub CDN 504s). Defaults to 6. |
+
+## Security
+
+Should you discover any security issues, please refer to Sigstore's [security
+process](https://github.com/sigstore/.github/blob/main/SECURITY.md)
