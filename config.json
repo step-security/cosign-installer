@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "sigstore/cosign-installer",
+    "synced_tag": "v4.1.4",
+    "synced_commit": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+    "archived": false
+  }
+}
