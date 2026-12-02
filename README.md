@@ -174,5 +174,4 @@ The following optional inputs:
 
 ## Security
 
-Should you discover any security issues, please refer to Sigstore's [security
-process](https://github.com/sigstore/.github/blob/main/SECURITY.md)
+Should you discover any security issues in this StepSecurity-maintained action, please refer to StepSecurity's [security policy](SECURITY.md).
